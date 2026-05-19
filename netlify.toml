@@ -1,0 +1,8 @@
+
+[[edge_functions]]
+  path = "/*"
+  function = "relay"
+
+[build]
+  publish = "public"
+  command = "npm run build"
